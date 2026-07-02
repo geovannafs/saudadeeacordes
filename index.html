@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Um acervo digital dedicado a composições originais, cifras de MPB, Bossa Nova e letras poéticas.">
+    <title>Saudade & Acordes | Acervo MPB</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">  <!--Chamando o estilo do arquivo CSS-->  
+</head>
+<body>
+
+    <header>
+        <div class="logo">Cordas & Poesia</div>
+        <nav> <!--Menu de navegação entre as páginas utilizando JavaScript para navegação-->
+            <a onclick="navegar('home')" class="nav-link active">Home</a>
+            <a onclick="navegar('letras')" class="nav-link">Minhas Letras</a>
+            <a onclick="navegar('cifras')" class="nav-link">Cifras</a>
+            <a onclick="navegar('contato')" class="nav-link">Contato</a>
+        </nav>
+    </header>
+
+    <!--Criando a primeira página-->
+    <section id="home" class="page active">
+        <div class="hero"> 
+            <h1>Harmonias de Gaveta</h1>
+            <p>Um acervo dedicado a composições nascidas no silêncio da madrugada. Acordes complexos para sentimentos simples.</p>
+        </div>
+
+        <div class="grid-destaques">
+            <div class="card">
+                <h3>A Vibe</h3>
+                <p>Inspirações que vão da batida de João Gilberto à melancolia contemporânea de Rubel e Tim Bernardes.</p>
+            </div>
+            <div class="card">
+                <h3>Última Cifra Adicionada</h3>
+                <p><strong>"Café Frio em Maio"</strong><br>Afinação padrão • Tom: C7M • Progresso: II-V-I</p>
+            </div>
+        </div>
+    </section>
+
+    <!--Criando a segunda página-->
+    <section id="letras" class="page">
+        <h1>Escritos</h1>
+        <p class="subtitle">Ajuste a leitura para o seu conforto visual</p>
+
+        <div class="toolbar">
+            <span style="font-size: 0.85rem; color: var(--text-muted);">Tamanho da letra:</span>
+            <button class="btn-tool" onclick="mudarFonte(-2)">A-</button>
+            <button class="btn-tool" onclick="mudarFonte(2)">A+</button>
+            <span id="indicador-fonte" style="font-size: 0.8rem; font-family: monospace;">18px</span>
+        </div>
+
+        <div class="poema-container">
+            <h2 style="margin-bottom: 1.5rem;">Retrato Quase Apagado</h2>
+            <div id="texto-musica" class="letra-texto">
+                A chaleira avisa que o dia acordou
+                Mas a casa ainda guarda o escuro de ontem
+                Olho a janela e o tempo parou
+                Na curva da rua que os carros não sobem.
+
+                Eu fiz um acorde com sétima e maior
+                Pra ver se disfarça a falta do tom
+                Mas toda harmonia me soa bem pior
+                Quando o silêncio é o nosso único som.
+            </div>
+        </div>
+        <div class="poema-container">
+            <h2 style="margin-bottom: 1.5rem;">Sobre o luto</h2>
+            <div id="texto-musica" class="letra-texto">
+                O luto é como glitter. 
+                No começo, está em toda parte.. em suas mãos, 
+                em seus cabelos, espalhados por todos os cantos de sua vida. 
+                Você tenta limpá-lo, para restaurar algum senso de ordem.
+                E por um tempo, parece que você conseguiu.
+                Mas então, um dia, você move um sofá ou abre uma gaveta esquecida, 
+                e lá está ela novamente. Um pequeno brilho que pega a luz e lembra o que você perdeu.
+                Ele não desaparece completamente. Ele se acalma, se torna mais silencioso, menos opressor. 
+                Você aprende a conviver com ele, a carregá-lo suavemente. 
+                E anos depois, quando você encontrar um pouco desse brilho 
+                escondido atrás de uma prateleira, você pode sorrir. 
+                Talvez até rir. Porque te lembra do amor, da conexão, 
+                de alguém que importava profundamente.
+                Eventualmente, algo chamará sua atenção... 
+                uma foto, uma música favorita, um perfume familiar e, 
+                em vez de dor, você sentirá calor. 
+                Essa é a verdade silenciosa sobre o luto. 
+                Ele permanece com você, mas muda. Torna-se parte da sua história, 
+                um eco suave do amor que nunca realmente foi embora.
+            </div>
+        </div>
+        <div class="poema-container">
+            <h2 style="margin-bottom: 1.5rem;">Sobre pessoas</h2>
+            <div id="texto-musica" class="letra-texto">
+                Existem pessoas que entram na sua vida e ganham o seu coração. 
+                É por essas pessoas que você deve chorar, não pelas que o ferem. 
+                Doe seus pensamentos e seu tempo para quem faz bem a você, 
+                não para quem é assaltante da sua paz, sequestrador de suas alegrias.
+            </div>
+        </div>
+        <div class="poema-container">
+            <h2 style="margin-bottom: 1.5rem;">Sobre a saudade</h2>
+            <div id="texto-musica" class="letra-texto">
+                Ah que saudade de você num dia de sol,
+                Ah que saudade de vc num dia de chuva,
+                Ah que saudade de você em uma quinta qualquer, 
+                quando eu quero te ver, quando eu quero te abraçar... 
+                E sabendo que não dá, me deito pra te ver.
+            </div>
+        </div>
+    </section>
+
+    <!--Criando a terceira página-->
+
+    <section id="cifras" class="page">
+        <h1>Acervo Cifrado</h1>
+        <p class="subtitle">Apoie o celular na estante do violão e ative a rolagem</p>
+
+        <div class="toolbar">
+            <button id="btn-auto-scroll" class="btn-scroll" onclick="alternarScroll()"> 
+                ▶ Iniciar Auto-Scroll
+            </button>
+            <select id="velocidade-scroll" style="padding: 0.4rem; border-radius: 4px;">
+                <option value="1">Lento (Bossa)</option>
+                <option value="2" selected>Normal (MPB)</option>
+                <option value="3">Rápido</option>
+            </select>
+        </div>
+
+        <div class="cifra-box">
+            <pre class="cifra-render">
+Tom: <span class="acorde">C7M</span>
+Introdução: <span class="acorde">C7M  |  Am7(9)  |  Dm7(9)  |  G7(13)</span>
+
+<span class="acorde">C7M</span>                 <span class="acorde">Am7(9)</span>
+ A chaleira avisa que o dia acordou
+<span class="acorde">Dm7(9)</span>                      <span class="acorde">G7(13)</span>
+ Mas a casa ainda guarda o escuro de ontem
+<span class="acorde">Em7</span>                 <span class="acorde">A7(b13)</span>
+ Olho a janela e o tempo parou
+<span class="acorde">Dm7(9)</span>                      <span class="acorde">Db7(9)</span>          <span class="acorde">C7M</span>
+ Na curva da rua que os carros não sobem...
+
+(Repete a estrutura harmônica)
+</pre>
+            <div style="height: 400px;"></div> </div>
+    </section>
+
+    <!--Criando a quarta página-->
+    <section id="contato" class="page">
+        <h1>Correspondência</h1>
+        <p class="subtitle">Para parcerias de arranjo, trocas poéticas ou feedback</p>
+        <!--Utilizando o for no label para acessibilidade-->
+        <form onsubmit="validarForm(event)">
+            <div>
+                <label for="nome">Seu Nome</label>
+                <input type="text" required placeholder="Ex: Chico Buarque" id="nome">
+            </div>
+            <div>
+                <label for="email">E-mail para retorno</label>
+                <input type="email" required placeholder="ola@musica.com" id="email">
+            </div>
+            <div>
+                <label for="assunto">Assunto</label>
+                <select id="assunto">
+                    <option>Parceria Musical / Colaboração</option>
+                    <option>Dúvida sobre harmonia/acorde</option>
+                    <option>Apenas um salve</option>
+                </select>
+            </div>
+            <div>
+                <label for="mensagem">Sua mensagem</label><br>
+                <textarea rows="5" placeholder="Escreva aqui..." id="mensagem"></textarea>
+            </div>
+            <button type="submit" class="btn-submit">Enviar Carta Digital</button>
+        </form>
+    </section>
+    <!--Chamndo o js no arquivo-->
+    <script src="script.js"></script> 
+    
+</body>
+</html>
