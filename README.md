@@ -29,3 +29,5 @@ O projeto foi construído utilizando as bases clássicas do desenvolvimento web:
 
 Para acesso rápido segue o link: 
 https://acordesepoesia.netlify.app/
+
+Projeto desenvolvido para fins acadêmicos e de portfólio.
